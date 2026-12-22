@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bagdogra Airport and NJP station pickups | Hairpin Cabs (concept)</title>
+<meta name="description" content="Bagdogra Airport and NJP station taxi pickups, and a calculator for when to leave the hills to catch your flight. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFC800">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/overpass-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-in">
+  <a class="logo" href="index.html" aria-label="Hairpin Cabs, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 56" width="230" height="56" role="img" aria-label="Hairpin Cabs"><path d="M28 3 L53 28 L28 53 L3 28Z" fill="#FFC800" stroke="#121212" stroke-width="3.5" stroke-linejoin="round"/><path d="M19 38 V24 a6 6 0 0 1 12 0 v6 a5 5 0 0 0 10 0 V18" fill="none" stroke="#121212" stroke-width="4" stroke-linecap="round"/><path d="M37 21 L41 16 L45 21" fill="none" stroke="#121212" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="64" y="31" font-family="Overpass, Arial Narrow, sans-serif" font-weight="900" font-size="26" fill="#121212" textLength="104" lengthAdjust="spacingAndGlyphs">HAIRPIN</text><rect x="172" y="10" width="54" height="26" fill="#121212"/><text x="199" y="30" text-anchor="middle" font-family="Overpass, Arial Narrow, sans-serif" font-weight="900" font-size="18" fill="#FFC800" textLength="44" lengthAdjust="spacingAndGlyphs">CABS</text><text x="65" y="50" font-family="Overpass Mono, monospace" font-weight="700" font-size="10" fill="#121212" textLength="160" lengthAdjust="spacingAndGlyphs">SILIGURI · DARJEELING · SIKKIM</text></svg>
+</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main"><a href="fares.html">Fare calculator</a><a href="routes.html">Routes</a><a href="fleet.html">Our cars</a><a href="airport.html" aria-current=page>Airport & station</a><a href="permits.html">Sikkim permits</a><a class="cta" href="book.html">Book a cab</a></nav>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><p class="kicker">Airport &amp; station</p><h1>Catch your flight, not a panic</h1><p class="lead">Coming down from the hills to Bagdogra? Tell us your flight time and where you are staying, and we tell you when to leave.</p></div></section>
+<div class="wrap flight"><form class="panel" id="leave" novalidate><h2>When should I leave?</h2><label class="field"><span>Flight departs</span><input type="time" name="flight" value="14:30"></label>
+  <label class="field"><span>Staying in</span><select name="from"><option value="njp">NJP Station</option><option value="siliguri">Siliguri</option><option value="mirik">Mirik</option><option value="kurseong">Kurseong</option><option value="darjeeling" selected>Darjeeling</option><option value="kalimpong">Kalimpong</option><option value="gangtok">Gangtok</option><option value="pelling">Pelling</option></select></label>
+  <label class="check"><input type="checkbox" name="monsoon"> It is the monsoon (June to September)</label></form>
+<div class="board" aria-live="polite"><h2>Leave by</h2><p class="big" id="l-time">8:45 am</p><ol id="l-steps"></ol></div></div>
+<section class="sec white"><div class="wrap"><div class="sec-head"><h2>Arriving?</h2><p>Your driver waits outside arrivals at Bagdogra or the main exit at NJP with a yellow Hairpin sign. We track your flight or train, and the first hour of waiting is free.</p></div><a class="btn" href="book.html?from=bagdogra">Book an airport pickup</a></div></section>
+</main>
+<footer class="site-foot"><div class="hazard" aria-hidden="true"></div><div class="wrap">
+  <div class="foot-top"><h2>Every hairpin, every hill, on time.</h2><a class="btn btn-y" href="book.html">Book a cab</a></div>
+  <div class="foot-grid">
+    <div><p class="foot-h">Hairpin Cabs</p><p>Taxis and car rental from Siliguri, Bagdogra and NJP to Darjeeling, Kalimpong, Mirik and Sikkim. Local drivers, fixed fares.</p></div>
+    <div><p class="foot-h">Ride</p><ul><li><a href="fares.html">Fare calculator</a></li><li><a href="routes.html">Popular routes</a></li><li><a href="fleet.html">Our cars</a></li></ul></div>
+    <div><p class="foot-h">Plan</p><ul><li><a href="airport.html">Airport &amp; station pickups</a></li><li><a href="permits.html">Sikkim permits</a></li><li><a href="book.html">Book a cab</a></li></ul></div>
+    <div><p class="foot-h">24 × 7</p><ul><li>+91 97330 61842</li><li><a href="mailto:book@hairpincabs.com">book@hairpincabs.com</a></li><li>Hill Cart Road, Siliguri</li></ul></div>
+  </div>
+  <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=hairpin-cabs">Ember Codes</a>. Hairpin Cabs is not a real business; fares, people, reviews and contact details are samples. Permit rules change: always check official sources.</span><span>&copy; 2026 Ember Codes</span></div>
+</div></footer>
+<script type="application/json" id="net-data">{"nodes": {"bagdogra": ["Bagdogra Airport", 120, 440, true], "njp": ["NJP Station", 420, 448, true], "siliguri": ["Siliguri", 300, 395, true], "sevoke": ["Sevoke", 372, 358, false], "mirik": ["Mirik", 175, 300, true], "kurseong": ["Kurseong", 282, 292, true], "darjeeling": ["Darjeeling", 245, 190, true], "teesta": ["Teesta Bazar", 385, 255, false], "kalimpong": ["Kalimpong", 445, 222, true], "rangpo": ["Rangpo", 480, 195, false], "gangtok": ["Gangtok", 505, 105, true], "pelling": ["Pelling", 290, 80, true]}, "edges": [["bagdogra", "siliguri", 14, "p"], ["njp", "siliguri", 7, "p"], ["siliguri", "kurseong", 32, "h"], ["kurseong", "darjeeling", 30, "h"], ["siliguri", "mirik", 50, "h"], ["mirik", "darjeeling", 45, "h"], ["siliguri", "sevoke", 22, "p"], ["sevoke", "teesta", 33, "h"], ["teesta", "kalimpong", 15, "h"], ["teesta", "rangpo", 25, "h"], ["rangpo", "gangtok", 40, "h"], ["darjeeling", "teesta", 33, "h"], ["darjeeling", "pelling", 85, "h"], ["gangtok", "pelling", 115, "h"], ["bagdogra", "njp", 18, "p"]], "speed": {"p": 35, "h": 24}, "cars": {"hatch": {"name": "Hatchback", "seats": 4, "bags": 2, "rate": 28}, "sedan": {"name": "Sedan", "seats": 4, "bags": 3, "rate": 34}, "suv": {"name": "SUV", "seats": 7, "bags": 5, "rate": 46}, "tt": {"name": "Tempo Traveller", "seats": 12, "bags": 10, "rate": 70}}, "base": 600}</script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
